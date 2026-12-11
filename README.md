@@ -4,8 +4,10 @@ Two quantitative finance projects, built from first principles in Python and PyT
 tested on real market data: **20 years of S&P 500 (SPY) and VIX** history, and **67 real
 traded Bitcoin options** from Deribit.
 
+**▶ [Try the live Deep Hedging demo in your browser](https://taneeshk12.github.io/quant-projects/deep_hedging/demo/)**: the trained network runs in the page, no install needed.
+
 ![Deep Hedging Lab: the trained network hedging live in the browser](docs/demo.png)
-<sub>The interactive demo (`deep_hedging/demo/index.html`): the trained network runs in the page. Move the dials and it re-hedges 1,500 simulated months.</sub>
+<sub>The [interactive demo](https://taneeshk12.github.io/quant-projects/deep_hedging/demo/) (`deep_hedging/demo/index.html`): the trained network runs in the page. Move the dials and it re-hedges 1,500 simulated months.</sub>
 
 ## Projects
 
